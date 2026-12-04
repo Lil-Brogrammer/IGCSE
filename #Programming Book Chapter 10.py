@@ -92,3 +92,35 @@ print(Numbers[index])
 #     right(72)
 
 # mainloop()
+
+# EoC Task 4b
+
+# num1 = int(input("Enter the first digit: "))
+# num2 = int(input("Enter the second digit: "))
+# num3 = int(input("Enter the third digit: "))
+# num4 = int(input("Enter the fourth digit: "))
+# num5 = int(input("Enter the fifth digit: "))
+# num6 = int(input("Enter the sixth digit: "))
+# numbers = [num1, num2, num3, num4, num5, num6]
+
+# for i in range(0, 5):
+#     if numbers[i] == numbers[(len(numbers)-1)-i]:
+#         palindrome = True
+#     else:
+#         palindrome = False
+
+# if palindrome == True:
+#     print("palindrome!")
+# else:
+#     print("Not a palindrome!")
+
+
+# Chapter 11 preview/key concepts
+
+# myFile = open("sample.txt", 'w')
+# myFile.write("hmm whaa")
+# myFile.close()
+
+# myFile = open("sample.txt", 'r')
+# myList = myFile.read().split()
+# print(myList[1])
